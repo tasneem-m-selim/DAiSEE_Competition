@@ -1,6 +1,6 @@
 Team,Accuracy,F1-Score
 qwen2.5-coder:32b,50.67,23.16
-tasneem-m-selim,50.67,41.66
+Logistic Regression,50.67,41.66
 Human2_Resnet1D,45.33,22.89
 Human4_conv1D,44.0,22.88
 qwen2.5-coder:14b,44.0,18.0
