@@ -48,7 +48,7 @@ y_true = merged["true_label"]
 y_pred = merged["pred_label"]
 
 accuracy = round(accuracy_score(y_true, y_pred) * 100, 2)
-f1 = round(f1_score(y_true, y_pred, average="macro") * 100, 2)
+f1 = round(f1_score(y_true, y_pred, average="macro", zero_division=0) * 100, 2)
 
 print(f"Accuracy for {team_name}: {accuracy:.2f}%")
 print(f"F1 Score for {team_name}: {f1:.2f}%")
